@@ -59,8 +59,14 @@ function Home() {
 
   async function handleCreate() {
     const cols = columns.map((c) => c.trim()).filter(Boolean);
-    if (!name.trim()) return toast.error("Dê um nome para a tabela");
-    if (cols.length === 0) return toast.error("Adicione pelo menos uma coluna");
+    if (!name.trim()) {
+      toast.error("Dê um nome para a tabela");
+      return;
+    }
+    if (cols.length === 0) {
+      toast.error("Adicione pelo menos uma coluna");
+      return;
+    }
     const table = await createTable(
       name.trim(),
       cols.map((c) => ({ id: newId(), name: c, hint: "" })),

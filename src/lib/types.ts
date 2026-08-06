@@ -18,7 +18,7 @@ export type RowDoc = {
   tableId: string;
   createdAt: number;
   status: RowStatus;
-  error?: string;
+  error?: string | undefined;
   values: Record<string, string>;
-  photo?: Blob;
+  photo?: Blob | undefined;
 };

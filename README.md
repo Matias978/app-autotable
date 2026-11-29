@@ -1,26 +1,53 @@
-# app-Autotable
+# 📸➡️📊 AutoTable — Da foto para a planilha
 
-Preciso que você crie um aplicativo que seja focado em construir tabelas do excel com extração de dados de imagens enviadas. Esse aplicativo deve funcionar da seguinte forma: Eu crio o esquento dele (colunas com nomes) e tiro a foto do objeto com as informações que eu quero que ele passe para a tabela. Dessa forma eu oriento ele a quais informações pegar e onde colocar. Quero bem simples e funcional
+**Transforme fotos de formulários, etiquetas e registros em tabelas do Excel, usando IA (OCR + transcrição inteligente).**
 
-This project was built with [Lovable](https://lovable.dev).
+🔗 **App online:** https://autotable.lovable.app
 
-**Live app**: https://autotable.lovable.app
+---
 
-## Build with Lovable
+## 💡 O problema
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/1202cf7b-022f-4792-bd44-c244a04d78c2).
+Em laboratórios, indústrias e escritórios, muita informação ainda nasce no papel: formulários, etiquetas, fichas e anotações.
+Passar esses dados para uma planilha é lento, repetitivo e sujeito a erros de digitação.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## ✅ A solução
 
-## Development
+O AutoTable deixa **você definir a estrutura** e a **IA faz a transcrição**:
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+1. **Monte o cabeçalho** da sua tabela (os nomes das colunas que você quer preencher)
+2. **Tire uma foto** ou envie a imagem do documento
+3. A IA **lê a imagem (OCR)**, identifica as informações pedidas e **preenche cada coluna**
+4. **Revise** os dados na tela e **exporte para Excel (.xlsx)**
+
+Você orienta quais informações pegar e onde colocar. Simples e funcional.
+
+## ✨ Funcionalidades
+
+- 🧩 Tabelas com colunas personalizadas
+- 🤖 Extração de dados de imagens com IA (OCR + interpretação do conteúdo)
+- ✏️ Revisão e edição dos dados antes de exportar
+- 📥 Exportação para Excel
+- 📱 Funciona no navegador do computador e do celular
+
+## 🛠️ Tecnologias
+
+- **TypeScript** + **React** (TanStack Router / TanStack Start)
+- **Vite** e **Tailwind CSS**, com componentes **shadcn/ui**
+- **IA multimodal** para leitura e transcrição das imagens
+- Geração de planilhas **.xlsx** no próprio app
+
+## 🚀 Rodando localmente
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+git clone https://github.com/Matias978/app-autotable.git
+cd app-autotable
+npm install
 npm run dev
 ```
+
+> A extração por IA precisa da variável de ambiente `LOVABLE_API_KEY`.
+
+---
+
+Desenvolvido por **Matheus Matias** · [LinkedIn](https://www.linkedin.com/in/matheusmatiass)
